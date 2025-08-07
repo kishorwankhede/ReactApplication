@@ -1,0 +1,74 @@
+/* App.css */
+
+body {
+  background-color: #0f9dbd;
+  margin: 0;
+  font-family: Arial, sans-serif;
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+}
+
+.container {
+  height: 220px;
+  width: 500px;
+  border: 3px solid #ff4d4d;
+  background-color: lab(41.96% 66.17 -24.07);
+  border-radius: 10px;
+  padding: 20px;
+  margin-top: 40px;
+  
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+input[type="text"] {
+  width: 90%;
+  padding: 10px;
+  font-size: 16px;
+  margin-top: 10px;
+  border: 2px solid #000000;
+  border-radius: 5px;
+}
+
+input[type="button"] {
+  margin-top: 15px;
+  padding: 10px 25px;
+  font-size: 16px;
+  background-color: #4caf50;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.showbook {
+  margin-top: 40px;
+  text-align: center;
+}
+
+.showbook h1 {
+  color: #333;
+  margin-bottom: 20px;
+}
+
+.mydata {
+  border-collapse: collapse;
+  margin: 0 auto;
+  width: 60%;
+}
+
+.mydata th,
+.mydata td {
+  border: 1px solid #1a1818;
+  padding: 10px;
+  font-size: 16px;
+  color: #1a1919;
+}
+
+.mydata th {
+  background-color: #f2f2f2;
+}
